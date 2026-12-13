@@ -70,3 +70,9 @@ I am an **Applied AI & High-Performance Systems Engineer** specializing in enter
 <sub>Crafted with engineering precision. Maintained by [@ApatheticMioz](https://github.com/ApatheticMioz).</sub>
 
 </div>
+
+---
+
+## ClawGuard
+
+Maintainer of [ClawGuard](https://github.com/ApatheticMioz/clawguard) - a zero-dependency security scanner for AI agent infrastructure (harness configs, MCP server definitions, SKILL.md skills). 26 rules mapped to the 2026 incident record; CLI, MCP server, GitHub Action, Docker. Site: https://apatheticmioz.github.io/clawguard/ · Paid audits via issue.
